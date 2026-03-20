@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Responsive Landing Page</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:transparent;
+padding:20px;
+text-align:center;
+transition:0.3s;
+}
+
+nav a{
+margin:15px;
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+.scrolled{
+background:black;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(45deg,#2c3e50,#3498db);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+.content{
+height:1000px;
+padding:100px;
+}
+</style>
+</head>
+
+<body>
+
+<nav id="navbar">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Responsive Landing Page</h1>
+<p>SkillCraft Technology Task</p>
+</section>
+
+<section class="content">
+<h2>Scroll Down</h2>
+<p>Navbar will change color when scrolling.</p>
+</section>
+
+<script>
+window.addEventListener("scroll",function(){
+let nav=document.getElementById("navbar");
+
+if(window.scrollY>50){
+nav.classList.add("scrolled");
+}
+else{
+nav.classList.remove("scrolled");
+}
+});
+</script>
+
+</body>
+</html>
